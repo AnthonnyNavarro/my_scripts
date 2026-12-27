@@ -11,12 +11,12 @@ if [[ $EUID -ne 0 ]]; then
 fi
 
 pkgs=(
-  alacritty base base-devel bspwm btop clang cmake curl dmenu fastfetch fd feh
-  ffmpeg fzf gcc git github-cli lazygit librewolf luarocks make man-db
-  man-pages neovim nodejs npm picom polybar python-mutagen python-pip
+  alacritty base base-devel bspwm btop clang cmake cmus curl dmenu fastfetch fd
+  feh ffmpeg fzf gcc git github-cli lazygit librewolf luarocks make man-db
+  man-pages neovim nodejs npm opusfile picom polybar python-mutagen python-pip
   python-pynvim ripgrep rust starship sxhkd tmux tree-sitter-cli
   ttf-0xproto-nerd ttf-iosevka-nerd ttf-iosevkaterm-nerd ttf-profont-nerd unzip
-  valgrind wget xorg-server xorg-xinit yt-dlp
+  valgrind vcpkg wget xorg-server xorg-xinit yt-dlp
 )
 
 pacman -Syu --needed "${pkgs[@]}"
