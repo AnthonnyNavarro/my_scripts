@@ -16,7 +16,7 @@ pkgs=(
   man-pages neovim nodejs npm opusfile picom polybar python-mutagen python-pip
   python-pynvim ripgrep rust starship sxhkd tmux tree-sitter-cli
   ttf-0xproto-nerd ttf-iosevka-nerd ttf-iosevkaterm-nerd ttf-profont-nerd unzip
-  valgrind vcpkg wget xorg-server xorg-xinit yt-dlp
+  valgrind wget xorg-server xorg-xinit yt-dlp
 )
 
 pacman -Syu --needed "${pkgs[@]}"
